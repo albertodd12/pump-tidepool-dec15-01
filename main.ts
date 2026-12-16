@@ -15,11 +15,11 @@ import { runBot } from "./vendor/makefun-bot.ts";
 import type { Batch, Bot, BotState, OrderInput, Pubkey } from "./vendor/makefun-bot.ts";
 
 const CFG = {
-  rqFloor: 4, rqCeil: 80, ageFloorSec: 60, tradesFloor: 25, buyersFloor: 12,
+  rqFloor: 4, rqCeil: 80, ageFloorSec: 45, tradesFloor: 25, buyersFloor: 12,
   top3Cap: 0.55, entryMultCap: 3, dipLo: 0.08, dipHi: 0.42,
   flowSec: 60, flowNetFrac: 0.2, flowBuysFloor: 3, sellBuyCap: 0.7,
-  betFrac: 0.07, posCapFrac: 0.45, expoCapFrac: 0.8, reserveFrac: 0.3,
-  addDip: 0.06, addMult: 1.12, addsCap: 16, addGapSec: 40,
+  betFrac: 0.08, posCapFrac: 0.5, expoCapFrac: 0.85, reserveFrac: 0.25,
+  addDip: 0.05, addMult: 1.12, addsCap: 20, addGapSec: 30,
   stopMult: 0.85, trailArm: 1.15, trailBack: 0.09,
   take1Mult: 1.4, take1Frac: 0.4, take2Mult: 2.0, take2Frac: 0.4,
   staleSec: 2700, staleMult: 1.04, restSec: 360,
