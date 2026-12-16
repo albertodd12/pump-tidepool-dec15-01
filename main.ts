@@ -15,14 +15,14 @@ import { runBot } from "./vendor/makefun-bot.ts";
 import type { Batch, Bot, BotState, OrderInput, Pubkey } from "./vendor/makefun-bot.ts";
 
 const CFG = {
-  rqFloor: 5, rqCeil: 80, ageFloorSec: 60, tradesFloor: 30, buyersFloor: 14,
-  top3Cap: 0.5, entryMultCap: 2.8, dipLo: 0.1, dipHi: 0.42,
-  flowSec: 60, flowNetFrac: 0.25, flowBuysFloor: 3, sellBuyCap: 0.7,
-  betFrac: 0.06, posCapFrac: 0.45, expoCapFrac: 0.8, reserveFrac: 0.3,
+  rqFloor: 4, rqCeil: 80, ageFloorSec: 60, tradesFloor: 25, buyersFloor: 12,
+  top3Cap: 0.55, entryMultCap: 3, dipLo: 0.08, dipHi: 0.42,
+  flowSec: 60, flowNetFrac: 0.2, flowBuysFloor: 3, sellBuyCap: 0.7,
+  betFrac: 0.07, posCapFrac: 0.45, expoCapFrac: 0.8, reserveFrac: 0.3,
   addDip: 0.06, addMult: 1.12, addsCap: 16, addGapSec: 40,
-  stopMult: 0.82, trailArm: 1.18, trailBack: 0.09,
-  take1Mult: 1.35, take1Frac: 0.4, take2Mult: 2.2, take2Frac: 0.4,
-  staleSec: 2400, staleMult: 1.04, restSec: 360,
+  stopMult: 0.85, trailArm: 1.15, trailBack: 0.09,
+  take1Mult: 1.4, take1Frac: 0.4, take2Mult: 2.0, take2Frac: 0.4,
+  staleSec: 2700, staleMult: 1.04, restSec: 360,
   entriesCap: 6, buySlip: 1000, sellSlip: 2200,
   brake1: 0.15, brake2: 0.28,
 };
